@@ -1,0 +1,27 @@
+Welcome to the sektor-po-1989 wiki!
+
+Układ
+
+# Podział na lata
+
+[[Podział na lata]]
+
+# procesy do opisu
+
+[[Legislacja i rzecznictwo]]
+
+## Współpraca z administracją
+
+[[relacje z rządem]]
+
+[[relacje z samorządem]]
+
+# tematy zapasowe
+
+## Czarna strona sektora
+
+## standardy
+
+# Bibliografia 
+
+http://asocjacje.org/wp-content/uploads/2016/01/trzeci_sektor-3.pdf
