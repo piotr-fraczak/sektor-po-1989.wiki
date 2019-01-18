@@ -18,9 +18,13 @@ Układ
 
 # tematy zapasowe
 
-## Czarna strona sektora
+[[Niepełnosprawni]]
 
-## standardy
+[[religijne]]
+
+[[Czarna strona sektora]]
+
+[[ standardy]]
 
 # Bibliografia 
 
