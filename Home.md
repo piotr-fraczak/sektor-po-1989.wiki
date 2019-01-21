@@ -14,21 +14,9 @@ Układ
 
 [[Legislacja i rzecznictwo]]
 
-## Współpraca z administracją
+Współpraca z administracją - [[relacje z rządem]], [[relacje z samorządem]]
 
-[[relacje z rządem]]
-
-[[relacje z samorządem]]
-
-# tematy zapasowe
-
-[[Niepełnosprawni]]
-
-[[religijne]]
-
-[[Czarna strona sektora]]
-
-[[ standardy]]
+Propozycje: [[Niepełnosprawni]] (?) [[religijne]] (?) [[Czarna strona sektora]] (?) [[standardy]] (?)
 
 # Bibliografia 
 
