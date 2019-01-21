@@ -6,6 +6,10 @@ Układ
 
 [[Podział na lata]]
 
+# W pracy 
+
+[[relacje z samorządem]] (Łukasz ) [[Infrastruktura]] (Piotr) [[Ofipy]] (Weronika?) [[Feministyczne]] (Dorota ?) [[Watchdogi]] (Ryszard ?)
+
 # procesy do opisu
 
 [[Legislacja i rzecznictwo]]
