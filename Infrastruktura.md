@@ -26,6 +26,20 @@ Zupełnie z innym działaniem mieliśmy do czynienia w ramach przedakcesyjnego P
 Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
 Ośrodków Wsparcia - prapoczatki dzisiejszej Sieci SPLO
 
+Infrastruktura w czasie powodzi 1997 - Tratwa, 
+
+Infrastruktury branżowe
+
+
+
+
+
+
+
+
+
+
+
 - Probonus
 
 - regionalizacjia FIO? 
