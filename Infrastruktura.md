@@ -17,17 +17,48 @@ Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych
 - Program Dialog Społeczny i Program 0-22 (ROW-y)
 
 
-## Federacje, ośrodki wsparcia, pełnomocnicy
+### Federacje, ośrodki wsparcia, pełnomocnicy
 
-## Czasopisma 
+### Czasopisma 
 
-## Doradztwo
+### Doradztwo
 
 FRSO
 
-## Reprezentacja 
+### Reprezentacja
+
+### Integracja
+
+Pro Bonus
+
+## Przykłady infrastruktury branżowej 
 
 
 
 # Kościec czy komórki pasożytnicze
+
+Bibliografia
+
+Piotr Frączak Organizacje infrastruktury sektora pozarządowego w Polsce. Analiza działań" Centrum BORDO Warszawa 2003
+
+Piotr Frączak Prasa pozarządowa jako element infrastruktury trzeciego sektora w Polsce Centrum BORDO Warszawa 2001
+
+Katarzyna Sadło (red.) Z nami łatwiej czyli infrastruktura trzeciego sektora FRSO Warszawa 2005
+
+Czyjej infrastruktury potrzebuje trzeci sektor? ngo.pl Emil Nagalewski, Janusz Piechoczek
+5 lutego 2016 https://publicystyka.ngo.pl/czyjej-infrastruktury-potrzebuje-trzeci-sektor
+
+11. Jakiej infrastruktury potrzebuje 3 sektor? („własność”, jakość, gęstość, oferta etc.) - jeden z tematów III Sektor dla Polski https://publicystyka.ngo.pl/splot-co-dalej-z-3-sektorem
+
+Marcin Dadel INFRASTRUKTURA III SEKTORA
+ w Elementarz III Sektora https://files2.ngo.pl/files/biblioteka.ngo.pl/public/ksiazki/Klon/elementarz_III_sektora.pdf
+
+„Diagnoza organizacji infrastrukturalnych oraz identyfikacja
+zapotrzebowania organizacji pozarządowych na usługi
+świadczone przez organizacje infrastrukturalne”
+Autorzy:
+Małgorzata Leszczyńska
+Piotr Stronkowski
+Agnieszka Szczurek
+Jacek Szut  http://www.ekonomiaspoleczna.gov.pl/download/files/Biblioteka/diagnoza%20organizacji.pdf
 
