@@ -5,52 +5,82 @@ bez [[Ofipy]]
 Pojęcie 'infrastruktury trzeciego sektora" pojawiło się w ramach prób definicji trzeciego sektora w 1997 roku (seminarium IFIS PAN {Fraczak 2001 s. }), gdy "trzeci sektor" próbowano zdefiniować pozytywnie jako nową jakość połączoną poczuciem przynależności i infrastruktury, czyli "systemu instytucji umożliwiających reprezentowanie, przepływ informacji oraz definiowanie potrzeb". Pojęcie to - pojawiające się również w publikacjach międzynarodowych (np. Budowanie infrastruktury organizacyjnej społeczeństwa obywatelskiego - Międzynarodowa Deklaracja Zasad 2002 {Poza Rządami... 2004 s. 129}) budzi kontrowersje i często zastępowane jest pojęciem "organizacje wspierające", które nie oddaje ostatecznie istoty rzeczy, która nie tylko wspiera, ale i integruje, komunikuje, a także reprezentuje interesy. 
 
 
-## Początki
-Historia polskich organizacji infrastrukturalnych po 1989 roku wiąże się początkowo z 
+## Początki 1989-1993
+Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna), która chciała wspierać nie tylko poszczególne organizacje, ale i cały sektor. Historia polskich organizacji infrastrukturalnych po 1989 roku wiąże się początkowo z:
 
 1. bankami danych o inicjatywach społecznych {ASOCJACJE }, 
 2. pierwszymi czasopismami (w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji), oraz 
 3. pierwszymi inicjatywami federacyjnymi i wspierającymi.
 
-Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna), która chciała wspierać nie tylko poszczególne organizacje, ale i cały sektor. 
+Pomoc zachodnia - amerykańskie badania ???? 
 
-Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych. Program Dialog Społeczny i Program 0-22 (ROW-y)
+## 1994 - 1997
 
-Pomoc zachodnia - amerykańskie badania
+Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych. Budowanie od dołu i od góry
 
-## Budowanie od dołu i od góry
-
-Bardziej systematyczna praca została podjęta w trakcie prac wokół inicjatyw przedakcesyjnych, gdzie prace nad programem PHARE Dialog Społeczny gdzie organizacje były włączone w proces planowania, ale zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy z wydzieloną infrastrukturalna instytucję jaką było Centrum Informacji BORDO. Działania w tym obszarze ograniczały się do dostarczania informacji (BORDO), konkursów grantowych i prowadzenia szkoleń trenerskich.  
+Bardziej systematyczna praca została podjęta w trakcie prac wokół inicjatyw przedakcesyjnych, gdzie prace nad programem PHARE Dialog Społeczny gdzie organizacje były włączone w proces planowania, ale zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze ograniczały się do dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)), konkursów grantowych i prowadzenia szkoleń trenerskich.  
 
 Zupełnie z innym działaniem mieliśmy do czynienia w ramach przedakcesyjnego Programu
 Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
-Ośrodków Wsparcia - prapoczatki dzisiejszej Sieci SPLO
+Ośrodków Wsparcia - prapoczatki dzisiejszej Sieci SPLOT
 
-Infrastruktura w czasie powodzi 1997 - Tratwa, 
+## 1997 - Infrastruktura w czasie powodzi
 
-Infrastruktury branżowe
+ Tratwa, 
 
+## 1997 - 2000 - eksperymenty lokalne programy, cale, fundusze lokalne, 
 
+1999 - znika Forum Fundacji Polskich
 
+## Nowe otwarcie
 
+2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce" 
 
+2004-2005 ProBonus Jednym z efektów ProBonusa była wizja rozwoju
 
+na podstawie wizji powstała  strategia rozwoju strategia wspierania rozwoju sektora (w tym priorytety do FIO)
 
+2004-2006 EQUAL
 
+## 2007-2014 Różne drogi
 
-
-
-- Probonus
+### Ustawa o DPPiW - RDPP, FIO, Departament
 
 - regionalizacjia FIO? 
 
+Badania PSDB  2010 ????????
+
+### Fundusze Europejskie i wspieranie ES
+
+#### Komitety Monitorujace
+
+#### Ekonomia Społeczna
+
+#### Partycypacja
+
+#### ROEFSY
+
+CAl - tekst w Animacji Życia Pubblicznego
+
+## 2014-2015 Cenrtyfikowane OWESy
 
 
-Badania PSDB  2010
+
+# Infrastruktury branżowe
+
+
+
+
+
+
 
 Infrastruktura ES
 
 Infrastruktura animacji 
+
+
+# Notatki
+
 
 ### Federacje, ośrodki wsparcia, pełnomocnicy
 
