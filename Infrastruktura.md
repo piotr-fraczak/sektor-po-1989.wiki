@@ -4,18 +4,39 @@ bez [[Ofipy]]
 
 Pojęcie 'infrastruktury trzeciego sektora" pojawiło się w ramach prób definicji trzeciego sektora w 1997 roku (seminarium IFIS PAN {Fraczak 2001 s. }), gdy "trzeci sektor" próbowano zdefiniować pozytywnie jako nową jakość połączoną poczuciem przynależności i infrastruktury, czyli "systemu instytucji umożliwiających reprezentowanie, przepływ informacji oraz definiowanie potrzeb". Pojęcie to - pojawiające się również w publikacjach międzynarodowych (np. Budowanie infrastruktury organizacyjnej społeczeństwa obywatelskiego - Międzynarodowa Deklaracja Zasad 2002 {Poza Rządami... 2004 s. 129}) budzi kontrowersje i często zastępowane jest pojęciem "organizacje wspierające", które nie oddaje ostatecznie istoty rzeczy, która nie tylko wspiera, ale i integruje, komunikuje, a także reprezentuje interesy. 
 
+
+## Początki
 Historia polskich organizacji infrastrukturalnych po 1989 roku wiąże się początkowo z 
 
 1. bankami danych o inicjatywach społecznych {ASOCJACJE }, 
 2. pierwszymi czasopismami (w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji), oraz 
-3. pierwszymi inicjatywami federacyjnymi. 
+3. pierwszymi inicjatywami federacyjnymi i wspierającymi.
 
 Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna), która chciała wspierać nie tylko poszczególne organizacje, ale i cały sektor. 
 
-Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych
+Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych. Program Dialog Społeczny i Program 0-22 (ROW-y)
 
-- Program Dialog Społeczny i Program 0-22 (ROW-y)
+Pomoc zachodnia - amerykańskie badania
 
+## Budowanie od dołu i od góry
+
+Bardziej systematyczna praca została podjęta w trakcie prac wokół inicjatyw przedakcesyjnych, gdzie prace nad programem PHARE Dialog Społeczny gdzie organizacje były włączone w proces planowania, ale zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy z wydzieloną infrastrukturalna instytucję jaką było Centrum Informacji BORDO. Działania w tym obszarze ograniczały się do dostarczania informacji (BORDO), konkursów grantowych i prowadzenia szkoleń trenerskich.  
+
+Zupełnie z innym działaniem mieliśmy do czynienia w ramach przedakcesyjnego Programu
+Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
+Ośrodków Wsparcia - prapoczatki dzisiejszej Sieci SPLO
+
+- Probonus
+
+- regionalizacjia FIO? 
+
+
+
+Badania PSDB  2010
+
+Infrastruktura ES
+
+Infrastruktura animacji 
 
 ### Federacje, ośrodki wsparcia, pełnomocnicy
 
@@ -62,3 +83,4 @@ Piotr Stronkowski
 Agnieszka Szczurek
 Jacek Szut  http://www.ekonomiaspoleczna.gov.pl/download/files/Biblioteka/diagnoza%20organizacji.pdf
 
+P. Frączak, Rola infrastruktury III sektora w budowie ekonomii społecznej w Polsce, 2006. 
