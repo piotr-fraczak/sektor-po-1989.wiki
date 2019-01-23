@@ -5,16 +5,16 @@ bez [[Ofipy]]
 Pojęcie 'infrastruktury trzeciego sektora" pojawiło się w ramach prób definicji trzeciego sektora w 1997 roku (seminarium IFIS PAN {Fraczak 2001 s. }), gdy "trzeci sektor" próbowano zdefiniować pozytywnie jako nową jakość połączoną poczuciem przynależności i infrastruktury, czyli "systemu instytucji umożliwiających reprezentowanie, przepływ informacji oraz definiowanie potrzeb". Pojęcie to - pojawiające się również w publikacjach międzynarodowych (np. Budowanie infrastruktury organizacyjnej społeczeństwa obywatelskiego - Międzynarodowa Deklaracja Zasad 2002 {Poza Rządami... 2004 s. 129}) budzi kontrowersje i często zastępowane jest pojęciem "organizacje wspierające", które nie oddaje ostatecznie istoty rzeczy, która nie tylko wspiera, ale i integruje, komunikuje, a także reprezentuje interesy. 
 
 
-## Początki 1989-1993
+## Początki 1989-1992
 Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna), która chciała wspierać nie tylko poszczególne organizacje, ale i cały sektor. Historia polskich organizacji infrastrukturalnych po 1989 roku wiąże się początkowo z:
 
 1. bankami danych o inicjatywach społecznych {ASOCJACJE }, 
 2. pierwszymi czasopismami (w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji), oraz 
 3. pierwszymi inicjatywami federacyjnymi i wspierającymi.
 
-Pomoc zachodnia - amerykańskie badania ???? 
+Pomoc zachodnia - amerykańskie badania wskazały na nieadekwatność pomocy zachodniej (drodzy eksperci w ekskluzywnych hotelach), co wzmacniało chęć do budowy infrastruktury - efekt 1994 Rozpoczyna działalność Program Rozwoju Społeczeństwa Obywatelskiego, którego celem było wyszkolenie trenerów dla organizacji pozarządowych (późniejsza Fundacja Rozwoju społeczeństwa Obywatelskiego).
 
-## 1994 - 1997
+## 1992 - 1994
 
 Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych. Budowanie od dołu i od góry
 
@@ -23,6 +23,10 @@ Bardziej systematyczna praca została podjęta w trakcie prac wokół inicjatyw 
 Zupełnie z innym działaniem mieliśmy do czynienia w ramach przedakcesyjnego Programu
 Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
 Ośrodków Wsparcia - prapoczatki dzisiejszej Sieci SPLOT
+
+Rozpoczynają się pracę nad ideą Forum Inicjatw Pozarządowych (zob OFIPy)zakończone I regionalnym FIP-em w Gdańsku
+
+## 1994 - 1997
 
 ## 1997 - Infrastruktura w czasie powodzi
 
