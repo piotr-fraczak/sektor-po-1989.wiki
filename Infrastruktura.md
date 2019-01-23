@@ -8,7 +8,7 @@ Pojęcie 'infrastruktury trzeciego sektora" pojawiło się w ramach prób defini
 ## Początki 1989-1992
 Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna), która chciała wspierać nie tylko poszczególne organizacje, ale i cały sektor. Historia polskich organizacji infrastrukturalnych po 1989 roku wiąże się początkowo z:
 
-1. bankami danych o inicjatywach społecznych (Bank {ASOCJACJE }, 
+1. bankami danych o inicjatywach społecznych (Bank KLON ???? BIFIS{por. ASOCJACJE }, 
 2. pierwszymi czasopismami - w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji. Pierwsze czasopisma to ekologiczne Zielone Brygady, Biuletyn Inicjatyw Społecznych (od 1990 ASOCJACJE), Pomost 
 3. pierwszymi inicjatywami federacyjnymi i wspierającymi.
 
@@ -16,13 +16,22 @@ Pomoc zachodnia - amerykańskie badania wskazały na nieadekwatność pomocy zac
 
 ## 1992 - 1994
 
-Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych. Budowanie od dołu i od góry
+Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych.
 
-Bardziej systematyczna praca została podjęta w trakcie prac wokół inicjatyw przedakcesyjnych, gdzie prace nad programem PHARE Dialog Społeczny gdzie organizacje były włączone w proces planowania, ale zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze ograniczały się do dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)), konkursów grantowych i prowadzenia szkoleń trenerskich.  
 
-Zupełnie z innym działaniem mieliśmy do czynienia w ramach przedakcesyjnego Programu
+### Nowe Fundusze
+
+Program PHARE Dialog Społeczny, Fundusz batorego
+
+### Infrastruktura budowana od góry
+
+BORDO Bardziej systematyczna praca została podjęta w trakcie prac wokół inicjatyw przedakcesyjnych, gdzie prace nad programem PHARE Dialog Społeczny gdzie organizacje były włączone w proces planowania, ale zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze ograniczały się do dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)), konkursów grantowych i prowadzenia szkoleń trenerskich.  
+
+ROW-y Zupełnie z innym działaniem mieliśmy do czynienia w ramach przedakcesyjnego Programu
 Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
 Ośrodków Wsparcia - prapoczątki dzisiejszej Sieci SPLOT
+
+### Oddolnie
 
 Rozpoczynają się pracę nad ideą Forum Inicjatyw Pozarządowych (zob OFIPy) zakończone I regionalnym FIP-em w Gdańsku
 
@@ -37,7 +46,9 @@ Tratwa, Polder
 
 ## 1997 - 2000
 
-eksperymenty lokalne programy współpracy
+eksperymenty lokalne programy współpracy samorzadowe ośrodki wsparcia 
+
+Departament jako samodzielna instytucja kształtująca politykę
 
 Tworzenie sieci - cale, fundusze lokalne, 
 
@@ -47,7 +58,13 @@ Tworzenie sieci - cale, fundusze lokalne,
 
 rusza program liderów grup obywatelskich
 
+Pełnomocnik ds organizacji, sposoby wyboru reprezentacji
+
 2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce" 
+
+ProBonus 
+Konsultacje NPR i NSRO
+
 
 2004-2005 ProBonus Jednym z efektów ProBonusa była wizja rozwoju
 
