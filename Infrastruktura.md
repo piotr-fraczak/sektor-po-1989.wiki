@@ -8,8 +8,8 @@ Pojęcie 'infrastruktury trzeciego sektora" pojawiło się w ramach prób defini
 ## Początki 1989-1992
 Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna), która chciała wspierać nie tylko poszczególne organizacje, ale i cały sektor. Historia polskich organizacji infrastrukturalnych po 1989 roku wiąże się początkowo z:
 
-1. bankami danych o inicjatywach społecznych {ASOCJACJE }, 
-2. pierwszymi czasopismami (w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji), oraz 
+1. bankami danych o inicjatywach społecznych (Bank {ASOCJACJE }, 
+2. pierwszymi czasopismami - w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji. Pierwsze czasopisma to ekologiczne Zielone Brygady, Biuletyn Inicjatyw Społecznych (od 1990 ASOCJACJE), Pomost 
 3. pierwszymi inicjatywami federacyjnymi i wspierającymi.
 
 Pomoc zachodnia - amerykańskie badania wskazały na nieadekwatność pomocy zachodniej (drodzy eksperci w ekskluzywnych hotelach), co wzmacniało chęć do budowy infrastruktury - efekt 1994 Rozpoczyna działalność Program Rozwoju Społeczeństwa Obywatelskiego, którego celem było wyszkolenie trenerów dla organizacji pozarządowych (późniejsza Fundacja Rozwoju społeczeństwa Obywatelskiego).
@@ -22,21 +22,30 @@ Bardziej systematyczna praca została podjęta w trakcie prac wokół inicjatyw 
 
 Zupełnie z innym działaniem mieliśmy do czynienia w ramach przedakcesyjnego Programu
 Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
-Ośrodków Wsparcia - prapoczatki dzisiejszej Sieci SPLOT
+Ośrodków Wsparcia - prapoczątki dzisiejszej Sieci SPLOT
 
-Rozpoczynają się pracę nad ideą Forum Inicjatw Pozarządowych (zob OFIPy)zakończone I regionalnym FIP-em w Gdańsku
+Rozpoczynają się pracę nad ideą Forum Inicjatyw Pozarządowych (zob OFIPy) zakończone I regionalnym FIP-em w Gdańsku
 
 ## 1994 - 1997
 
+Dyskusja na temat pełnomocnicy, federacje czy ośrodki wsparcia I OFIP, Karta etyczna pozarządowe czy obywatelskie
+
+
 ## 1997 - Infrastruktura w czasie powodzi
 
- Tratwa, 
+Tratwa, Polder
 
-## 1997 - 2000 - eksperymenty lokalne programy, cale, fundusze lokalne, 
+## 1997 - 2000
+
+eksperymenty lokalne programy współpracy
+
+Tworzenie sieci - cale, fundusze lokalne, 
 
 1999 - znika Forum Fundacji Polskich
 
-## Nowe otwarcie
+## 2000- 2004 Nowe otwarcie
+
+rusza program liderów grup obywatelskich
 
 2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce" 
 
@@ -44,7 +53,11 @@ Rozpoczynają się pracę nad ideą Forum Inicjatw Pozarządowych (zob OFIPy)zak
 
 na podstawie wizji powstała  strategia rozwoju strategia wspierania rozwoju sektora (w tym priorytety do FIO)
 
-2004-2006 EQUAL
+## 2004-2006 
+
+EQUAL,
+
+komitety monitorujace KSTP
 
 ## 2007-2014 Różne drogi
 
@@ -60,30 +73,22 @@ Badania PSDB  2010 ????????
 
 #### Ekonomia Społeczna
 
+CRZL - pakty
+
 #### Partycypacja
 
 #### ROEFSY
 
-CAl - tekst w Animacji Życia Pubblicznego
+#### Animacja Publiczna
 
-## 2014-2015 Cenrtyfikowane OWESy
+CAl - tekst w Animacji Życia Publicznego
 
+## 2015-2015 Cenrtyfikowane OWESy Infrastruktura ES
 
-
-# Infrastruktury branżowe
-
-
-
-
-
-
-
-Infrastruktura ES
-
-Infrastruktura animacji 
-
+xxxxxxxxxxxxxx
 
 # Notatki
+Infrastruktury branżowe
 
 
 ### Federacje, ośrodki wsparcia, pełnomocnicy
