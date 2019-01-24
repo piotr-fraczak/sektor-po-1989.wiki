@@ -22,7 +22,7 @@ Koniec 1992 to także początek dyskusji nad pomocą zachodnią dla polskich org
 Z drugiej strony w ramach przygotowania dla Polski realizacji Programu PHARE "Civic Dialogue" organizacje zostały zaproszone do wypracowania założeń program zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze sprowadzały
 
 
-       RAMKA Budowanie mostów 
+       RAMKA Budowanie mostów - phare dialog
 
 ## 1992 - 1994
 
@@ -38,14 +38,13 @@ Ośrodków Wsparcia - prapoczątki dzisiejszej Sieci SPLOT
 
 ## 1994 - 1996
 
-W 1995 pojawia się w Polsce Projekt DemNet (Projekt Sieci Demokratycznej)
+W 1995 pojawia się w Polsce Projekt DemNet (Projekt Sieci Demokratycznej), w Ramach Ministerstwa Pracy likwiduje się Wydział ds Współpracy. Powstaje stanwisko Pełnomocnika - Krzysztof Więckiewicz
 
 RAMKA: Projekt Sieci Demokratycznej DemNet 1995-1998 finansowany przez USAID (Agencję Rządu USA ds Rozwoju Międzynarodowego) - rozdano 91 grantów 67 organizacjom na łączną kwotę 2 milionów dolarów. Zespół Projektu Sieci Demokratycznej przekształcił się w Akademię Rozwoju Filantropii. Publikacja podsumowująca "Porządnie poza rządem" Warszawa 1998
 
 To czas wielkiej debaty w sektorze. W sferze ideologicznej dyskutowano np. o kwestii Karty Zasad Działania Organizacji Pozarządowych (uchwalonej w 1996). Część tej dyskusji dotyczyła samej formy organizacji infrastruktury. Problem zarysował tekst Jerzego Boczonia "Rola i miejsce struktur pośredniczących w rozwoju sektora pozarządowego {Roczniak nr 0/1995}, który w triadzie:  (1) pełnomocnicy ds współpracy z organizacjami, (2) struktury parasolowe (federacje) i (3) centra wsparcia, wybiera centra, gdzie "niezależne organizacje podejmują rozmaite działania, mające na celu dostarczenie szerokiego wsparcia poszczególnym organizacjom i sektorowi jako całości". Dyskusja ta toczyła się na marginesie kolejnych regionalnych FIP-ów - szczególnie burzliwa w Poznaniu, gdzie organizacją FIP-u (w przeciwieństwie np. do Gdańska czy Lublina) była lokalna federacja (Wielkopolski Sejmik Pozarządowy ?). Odpowiedzią na tezy w Roczniaku odpowiedział na Łamach Biuletynu Forum Fundacji Polskich (12/1996) Piotr Konczewski w tekście "Teza i antyteza".
 
 Koncepcja FIPów, jako zjazdów organizacji - rodzaj demokracji bezpośredniej ani federacje, ani ośrodki wsparcia - była swoistą drogą pośrednią z... własną infrastrukturą  -  wojewódzkich (a więc wtedy było ich 49) koordynatorów FIP {Lista Asocjacje 1/1996} i własnym Stowarzyszenieniem na rzecz FIP. 
-
 
 ***
 
@@ -63,7 +62,7 @@ Jednak w 1997 powstałe Stowarzyszenie na rzecz FIP podpisało umowę współpra
 
 ## 1997 - 1999
 
-Systematycznie wspierana jest rozbudowa lokalnej współpracy (pomoc organizacji w przygotowywaniu i wdrażaniu programow współpracy, gdzie lokalne fora inicjatyw pozarządowych, lokalne ośrodki wsparcia (czasem - jak w Gdyni - budowane w ramach struktur samorządowych) i programy współpracy (wtedy jeszcze pomysły na unormowanie współpracy wynikajace z chęci współdziałania a nie narzuconych przepisów)
+Systematycznie wspierana jest rozbudowa lokalnej współpracy (pomoc organizacji w przygotowywaniu i wdrażaniu programow współpracy, gdzie lokalne fora inicjatyw pozarządowych, lokalne ośrodki wsparcia (czasem - jak w Gdyni - budowane w ramach struktur samorządowych) i programy współpracy (wtedy jeszcze pomysły na unormowanie współpracy wynikające z chęci współdziałania a nie narzuconych przepisów)
 
 Zaczyna się też wspieranie projektów sieciowych 
 
@@ -71,24 +70,55 @@ Zaczyna się też wspieranie projektów sieciowych
 
 * cale BORIS
 
+* Centra Wolontariatu
+
 1999 - znika Forum Fundacji Polskich
+
 
 ## 1999- 2004 Nowe otwarcie
 
-Stowarzyszenie na rzecz FIP podejmuje znów działania infrastrukturalne. Tworzy OBAL, zaczyna wydawać Biuletyn FIP, a za tym idzie Towarzystwo Wzajemnej Informacji (???), który przekształc się w NGO.PL
+Stowarzyszenie na rzecz FIP podejmuje znów działania infrastrukturalne. Tworzy OBAL, zaczyna wydawać Biuletyn FIP, a za tym idzie Towarzystwo Wzajemnej Informacji (???), który przekształca się w NGO.PL
 
 Pierwsze próby działań watchdogowych i rusza przy Fundacji Batorego program liderów grup obywatelskich
 
-Pełnomocnik ds organizacji, sposoby wyboru reprezentacji
+Pełnomocnik ds organizacji, sposoby wyboru reprezentacji zespół parlamentarny
 
-2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce", który rozpoczyna proces wsparcia dla integracji infrastruktury kończący się powołaniem Funduszu ProBonus {por. Katarzyna Sadło (red.) Z nami Łatwiej czyli Infrastruktura trzeciego sektora Warszawa 2005} 
+Program Europejski FIP
 
+Organizacje podjęły decyzję o budowaniu federacji  20 lutego 2002 w Warszawie konferencja "Budowanie reprezentacji trzeciego sektora". Organizatorami spotkania były: Stowarzyszenie na rzecz Forum Inicjatyw Pozarządowych i Sieć Wspierania Organizacji Pozarządowych SPLOT. W konferencji uczestniczyło około 80 osób reprezentujących ponad 60 organizacji pozarządowych z całego kraju. Podczas III OFIPu powołano Grupę Inicjatywną na rzecz budowania federacji organizacji pozarządowych. Przystąpiło do niej około 60 organizacji z całej Polski.  Pierwsze Walne Zgromadzenie odbyło się 6 grudnia 2003 roku.
+
+
+2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce", 
+***
+
+## Różne drogi od 2004
+Po 2004 a był to czas gdy wchodzi w życie UDPPiW, Polska wchodzi w trwającą europejską perspektywę finansową 2004-2006. Zaczynaja się procesy, które odbywają się równolegle
+
+### wewnątrz sektora
+
+z jednej strony ofop nie może ruszyć z drugiej Mott i Batory organizują konkurs na wsparcie infrastruktury tak powołany zostaje Funduszu ProBonus {por. Katarzyna Sadło (red.) "Z nami Łatwiej czyli Infrastruktura trzeciego sektora" Warszawa 2005} który rozpoczyna proces wsparcia dla integracji infrastruktury. Poza kolejnymi badaniami projekt ten przewiduje wspólne przeznaczenie posiadanych środków. Efektem tych działąń było m.in. wspólna wkładka do Tygodnika Powszechnego Rzecz Obywatelska, wspólne targi infrastruktury na OFIP-ie, decyzja o "postanowieniu ba OFOP" i prace nad dokumentem, który ostatecznie przyjął formę autorskiej Wizji Rozwoju Społeczeństwa Obywatelskiego (Frączak, Rogaczewska, Wygnański) i opartej na niej Strategii Rozwoju Społeczeństwa Obywatelskiego przyjętej na OFIP-ie. Dokumenty też zostały wzięte pod uwagę w tworzonej przez rząd Strategii Wspierania Rozwoju Społeczeństwa Obywatelskiego i stanowiły podstawę do ustalenia priorytetów FIO
+
+### Pożytek publiczny 
+
+Ustawa o pożytku - w kwestii infrastruktury - przewidywała
+
+1. obszar pożytku, który polegał na wsparciu innych organizacji
+2. rada pożytku i departament pożytku
+3. rady pożytku 
+4. ośrodki wsparcia
+
+### 
+
+
+
+
+2004-2006 
 
 na podstawie wizji powstała  strategia rozwoju strategia wspierania rozwoju sektora (w tym priorytety do FIO)
 
-## 2004-2006 
+### EQUAL
 
-### EQUAL,
+Nowa jakość (nie koniecznie pozytywną) w myślenie o organizacjach pozarządowych dała Inicjatywa Wspólnotowa EQUAL, której zadaniem było wzmocnienie tego, co zostało uznane za ekonomie społeczną. 
  
 ### Konsultacje NPR i NSRO
 
@@ -122,6 +152,10 @@ CRZL - pakty
 CAl - tekst w Animacji Życia Publicznego
 
 ## 2015-2015 Cenrtyfikowane OWESy Infrastruktura ES
+
+???? Maróz i organizacje wiejskie 
+
+Kolumny i organizacje ekologiczne
 
 xxxxxxxxxxxxxx
 
