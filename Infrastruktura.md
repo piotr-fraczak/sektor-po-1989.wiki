@@ -59,11 +59,10 @@ Jednak w 1997 powstałe Stowarzyszenie na rzecz FIP podpisało umowę współpra
 
 ## 1997 - 2000
 
-eksperymenty lokalne programy współpracy samorzadowe ośrodki wsparcia 
+Systematycznie wspierana jest rozbudowa lokalnej współpracy (pomoc organizacji w przygotowywaniu i wdrażaniu programow współpracy, gdzie lokalne fora inicjatyw pozarządowych, lokalne ośrodki wsparcia (czasem - jak w Gdyni - budowane w ramach struktur samorządowych) i programy współpracy (wtedy jeszcze pomysły na unormowanie współpracy wynikajace z chęci współdziałania a nie narzuconych przepisów)
 
-Departament jako samodzielna instytucja kształtująca politykę
+Zaczyna się wspieranie projektów sieciowych -  regionalne sieci wsparcia, fundusze lokalne, cale 
 
-Tworzenie sieci - cale, fundusze lokalne, 
 
 1999 - znika Forum Fundacji Polskich
 
@@ -77,6 +76,9 @@ Pełnomocnik ds organizacji, sposoby wyboru reprezentacji
 
 ProBonus 
 Konsultacje NPR i NSRO
+
+
+Departament jako samodzielna instytucja kształtująca politykę
 
 
 2004-2005 ProBonus Jednym z efektów ProBonusa była wizja rozwoju
