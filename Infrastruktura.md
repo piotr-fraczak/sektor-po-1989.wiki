@@ -46,6 +46,10 @@ To czas wielkiej debaty w sektorze. W sferze ideologicznej dyskutowano np. o kwe
 
 Koncepcja FIPów, jako zjazdów organizacji - rodzaj demokracji bezpośredniej ani federacje, ani ośrodki wsparcia - była swoistą drogą pośrednią z... własną infrastrukturą  -  wojewódzkich (a więc wtedy było ich 49) koordynatorów FIP {Lista Asocjacje 1/1996} i własnym Stowarzyszenieniem na rzecz FIP. 
 
+
+***
+
+
 ## 1997 - Infrastruktura w czasie powodzi
 
 Rok 1997 był specyficzny. Przede wszystkim tzw. "powódź stulecia" doprowadziła do znaczącego kryzysu. Po pierwsze większość organizacji zaangażowała się dodatkowo w działalność na rzecz powodzian, co zostało bardzo dobrze odebrane przez społeczeństwo ale też miało znaczące konsekwencje. Duże straty organizacji na terenach powodzi, sporo wysiłku, które organizacje skierowały na doraźną pomoc, a nie swoje główne zadania, spora część środków z funduszy dla organizacji, które wsparły działania na rzecz powodzian lub organizacje z tego terenu, co zmniejszyło środki na działania organizacji. Infrastruktura sektora też skierowała swoje działania w kierunku bieżącej akcji powstało przy Stowarzyszeniu na rzecz FIP Pozarządowy Ośrodek Informacji TRATWA (choć np. infrastruktura branżowa miała swoje działania np. pismo POLDER)
@@ -57,39 +61,41 @@ Jednak w 1997 powstałe Stowarzyszenie na rzecz FIP podpisało umowę współpra
 ***
 
 
-## 1997 - 2000
+## 1997 - 1999
 
 Systematycznie wspierana jest rozbudowa lokalnej współpracy (pomoc organizacji w przygotowywaniu i wdrażaniu programow współpracy, gdzie lokalne fora inicjatyw pozarządowych, lokalne ośrodki wsparcia (czasem - jak w Gdyni - budowane w ramach struktur samorządowych) i programy współpracy (wtedy jeszcze pomysły na unormowanie współpracy wynikajace z chęci współdziałania a nie narzuconych przepisów)
 
-Zaczyna się wspieranie projektów sieciowych -  regionalne sieci wsparcia, fundusze lokalne, cale 
+Zaczyna się też wspieranie projektów sieciowych 
 
+* fundusze lokalne, ARF
+
+* cale BORIS
 
 1999 - znika Forum Fundacji Polskich
 
-## 2000- 2004 Nowe otwarcie
+## 1999- 2004 Nowe otwarcie
 
-rusza program liderów grup obywatelskich
+Stowarzyszenie na rzecz FIP podejmuje znów działania infrastrukturalne. Tworzy OBAL, zaczyna wydawać Biuletyn FIP, a za tym idzie Towarzystwo Wzajemnej Informacji (???), który przekształc się w NGO.PL
+
+Pierwsze próby działań watchdogowych i rusza przy Fundacji Batorego program liderów grup obywatelskich
 
 Pełnomocnik ds organizacji, sposoby wyboru reprezentacji
 
-2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce" 
+2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce", który rozpoczyna proces wsparcia dla integracji infrastruktury kończący się powołaniem Funduszu ProBonus {por. Katarzyna Sadło (red.) Z nami Łatwiej czyli Infrastruktura trzeciego sektora Warszawa 2005} 
 
-ProBonus 
-Konsultacje NPR i NSRO
-
-
-Departament jako samodzielna instytucja kształtująca politykę
-
-
-2004-2005 ProBonus Jednym z efektów ProBonusa była wizja rozwoju
 
 na podstawie wizji powstała  strategia rozwoju strategia wspierania rozwoju sektora (w tym priorytety do FIO)
 
 ## 2004-2006 
 
-EQUAL,
+### EQUAL,
+ 
+### Konsultacje NPR i NSRO
 
-komitety monitorujace KSTP
+komitety monitorujące KSTP 
+
+Departament jako samodzielna instytucja kształtująca politykę
+
 
 ## 2007-2014 Różne drogi
 
