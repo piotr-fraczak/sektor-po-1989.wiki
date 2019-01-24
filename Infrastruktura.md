@@ -2,40 +2,47 @@ bez [[Ofipy]]
 
 # czym jest Infrastruktura
 
-Pojęcie 'infrastruktury trzeciego sektora" pojawiło się w ramach prób definicji trzeciego sektora w 1997 roku (seminarium IFIS PAN {Fraczak 2001 s. }), gdy "trzeci sektor" próbowano zdefiniować pozytywnie jako nową jakość połączoną poczuciem przynależności i infrastruktury, czyli "systemu instytucji umożliwiających reprezentowanie, przepływ informacji oraz definiowanie potrzeb". Pojęcie to - pojawiające się również w publikacjach międzynarodowych (np. Budowanie infrastruktury organizacyjnej społeczeństwa obywatelskiego - Międzynarodowa Deklaracja Zasad 2002 {Poza Rządami... 2004 s. 129}) budzi kontrowersje i często zastępowane jest pojęciem "organizacje wspierające", które nie oddaje ostatecznie istoty rzeczy, która nie tylko wspiera, ale i integruje, komunikuje, a także reprezentuje interesy. 
+Pojęcie 'infrastruktury trzeciego sektora" pojawiło się w ramach prób definicji trzeciego sektora w 1997 roku (seminarium IFIS PAN {Fraczak 2001 s. }), gdy "trzeci sektor" próbowano zdefiniować pozytywnie jako nową jakość połączoną poczuciem przynależności i infrastruktury, czyli "systemu instytucji umożliwiających reprezentowanie, przepływ informacji oraz definiowanie potrzeb". Pojęcie to - pojawiające się również w publikacjach międzynarodowych (np. Budowanie infrastruktury organizacyjnej społeczeństwa obywatelskiego - Międzynarodowa Deklaracja Zasad 2002 {Poza Rządami... 2004 s. 129}) budzi kontrowersje i często zastępowane jest pojęciem "organizacje wspierające", które nie oddaje ostatecznie istoty rzeczy, która nie tylko (i nie przede wszystkim) wspiera, ale i integruje, komunikuje, a także reprezentuje interesy. 
+
+W wąskiej definicji infrastruktury mieszczą się instytucje społeczeństwa obywatelskiego jednak wiele wskazuje na to, że częściowo rolę infrastrukturalną przejmują również instytucje prywatne i  publiczne "Do organizacji wsparcia niektórzy badacze zaliczają również centra wsparcia prowadzone przez
+samorządy jako jednostki organizacyjne (Gdynia, Gliwice, Szczecin, Sopot, Częstochowa, Płock, Białystok). (...)
+Z oficjalnych dokumentów rządowych wynika, że takie jednostki, jak Departament Pożytku Publicznego w Ministerstwie Pracy i Spraw Społecznych oraz Krajowy Ośrodek EFS, także należy uznać za organizacje infrastrukturalne" {Diagnoza  s. 41-42}.
 
 
 ## Początki 1989-1992
 Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna), która chciała wspierać nie tylko poszczególne organizacje, ale i cały sektor. Historia polskich organizacji infrastrukturalnych po 1989 roku wiąże się początkowo z:
 
-1. bankami danych o inicjatywach społecznych (Bank KLON ???? BIFIS{por. ASOCJACJE }, 
-2. pierwszymi czasopismami - w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji. Pierwsze czasopisma to ekologiczne Zielone Brygady, Biuletyn Inicjatyw Społecznych (od 1990 ASOCJACJE), Pomost 
-3. pierwszymi inicjatywami federacyjnymi i wspierającymi.
+1. bankami danych o inicjatywach społecznych (m.in. Bank Danych Inicjatyw Samopomocowych przy Komitecie Obywatelskim (Późniejsza Baza KLON), czy Biuro Informacji o Fundacjach i Stowarzyszeniach BIFIS {por. ASOCJACJE nr 1???}, 
+2. pierwszymi czasopismami - w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji. Pierwsze czasopisma to ekologiczne Zielone Brygady, Biuletyn Inicjatyw Społecznych (od 1990 Asocjacje), Pomost 
+3. pierwszymi inicjatywami federacyjnymi Krajowa Rada Organizacji Pozarządowych (KROP) i Forum Fundacji Polskich (FFP)
+4. pierwszymi organizacjami wspierającymi - taką formułę przyjęło np. Biuro Obsługi Ruchów Ekologicznych, powstaje Biuro Obsługi Ruchu Inicjatyw Samopomocowych (Społecznych) BORIS, czy wspomniany BIFIS (przekształcony później w działające przy Towarzystwie Przyjaciół Dzieci Biuro Obsługi Fundacji i Stowarzyszeń BOFIS). 
 
-Pomoc zachodnia - amerykańskie badania wskazały na nieadekwatność pomocy zachodniej (drodzy eksperci w ekskluzywnych hotelach), co wzmacniało chęć do budowy infrastruktury - efekt 1994 Rozpoczyna działalność Program Rozwoju Społeczeństwa Obywatelskiego, którego celem było wyszkolenie trenerów dla organizacji pozarządowych (późniejsza Fundacja Rozwoju społeczeństwa Obywatelskiego).
+Koniec 1992 to także początek dyskusji nad pomocą zachodnią dla polskich organizacji. Ogłoszone są wyniki badań {Daniel Siegel, Jenny Yancey "Odrodzenie społeczeństwa obywatelskiego. Rozwój sektora organizacji pozarządowych w Europie Środkowo-Wschodniej a rola pomocy zachodniej" Fundacja Braci Rockefellerów Nowy York 1992}, które zwracały uwagę na nieadekwatność pomocy zachodniej. 
+
+Z drugiej strony w ramach przygotowania dla Polski realizacji Programu PHARE "Civic Dialogue" organizacje zostały zaproszone do wypracowania założeń program zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze sprowadzały
+------
+RAMKA Budowanie mostów 
+-----
 
 ## 1992 - 1994
 
-Przybrało to szczególnie silne wydarzenie dotyczące funduszy przedakcesyjnych.
+Z początkiem 1993 rozpoczyna się proces budowania systemu wsparcia. Ruszają dwa podstawowe fundusze, które wyznaczały kierunek rozwoju organizacji i infrastruktury (kolejne edycje konkursu PHARE Dialog Społeczny oraz Funduszu Popierania Organizacji Pozarządowych Fundacji im. Stefana Batorego. Fundusze te wspierały konkretne rozwiązania infrastrukturalne -  w ramach Dialogu Społecznego system dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)) oraz program szkoleniowy, a w ramach Fundacji Batorego - Bazy Danych KLON JAWOR i Forum Fundacji Polskich.  
 
+Pojawiają się też nowi aktorzy. Rozpoczynają się pracę nad ideą Forum Inicjatyw Pozarządowych (zob OFIPy) zakończone I regionalnym FIP-em w Gdańsku
 
-### Nowe Fundusze
+Widać też efekty wniosków z badania Fundacji Braci Rockefellerów. W 1994 Rozpoczyna działalność Program Rozwoju Społeczeństwa Obywatelskiego, którego celem było wyszkolenie trenerów dla organizacji pozarządowych (późniejsza Fundacja Rozwoju społeczeństwa Obywatelskiego).
 
-Program PHARE Dialog Społeczny, Fundusz batorego
-
-### Infrastruktura budowana od góry
-
-BORDO Bardziej systematyczna praca została podjęta w trakcie prac wokół inicjatyw przedakcesyjnych, gdzie prace nad programem PHARE Dialog Społeczny gdzie organizacje były włączone w proces planowania, ale zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze ograniczały się do dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)), konkursów grantowych i prowadzenia szkoleń trenerskich.  
-
-ROW-y Zupełnie z innym działaniem mieliśmy do czynienia w ramach przedakcesyjnego Programu
+Zupełnie z innym działaniem (równoległym) mieliśmy do czynienia w ramach przedakcesyjnego Programu
 Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
 Ośrodków Wsparcia - prapoczątki dzisiejszej Sieci SPLOT
 
-### Oddolnie
+## 1994 - 1996
 
-Rozpoczynają się pracę nad ideą Forum Inicjatyw Pozarządowych (zob OFIPy) zakończone I regionalnym FIP-em w Gdańsku
+To czas wielkiej debaty w sektorze. W sferze ideologicznej dyskutowano np. o kwestii Karty Zasad Działania Organizacji Pozarządowych. Jednak część tej dyskusji dotyczyła samej formy organizacji infrastruktury. Dyskusję właściwie zapoczątkował tekst Jerzego Boczonia "Rola i miejsce struktur pośredniczących w rozwoju sektora pozarządowego {Roczniak nr 0/1995}, który w triadzie  (1) pełnomocnicy ds współpracy z organizacjami, (2) struktury parasolowe (federacje) i (3) centra wsparcia.  
 
-## 1994 - 1997
+
+
+
 
 Dyskusja na temat pełnomocnicy, federacje czy ośrodki wsparcia I OFIP, Karta etyczna pozarządowe czy obywatelskie
 
@@ -106,6 +113,8 @@ xxxxxxxxxxxxxx
 
 # Notatki
 Infrastruktury branżowe
+
+Co po funduszach zewnętrznych - Fundusz współpracy, Stowarzyszenie Dialog, Akademia Rozwoju Filantropii
 
 
 ### Federacje, ośrodki wsparcia, pełnomocnicy
