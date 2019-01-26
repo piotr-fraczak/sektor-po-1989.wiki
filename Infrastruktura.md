@@ -103,13 +103,25 @@ z jednej strony ofop nie może ruszyć z drugiej Mott i Batory organizują konku
 Ustawa o pożytku - w kwestii infrastruktury - przewidywała
 
 1. obszar pożytku, który polegał na wsparciu innych organizacji
+
+Obecnie jest to Art. 4 ust 33) działalności na rzecz organizacji pozarządowych oraz podmiotów
+wymienionych w art. 3 ust. 3, w zakresie określonym w pkt 1–32a. Dz.U. 2003 nr 96 poz. 873
+
+
 2. rada pożytku i departament pożytku
+
+Początkowo było tylko krajowa RDPP 
+
 3. rady pożytku 
+
+(od nowelizacji w 2010 również fakultatywne rady lokalne i wojewódzkie)
+
 4. ośrodki wsparcia
 
-### 
 
+***
 
+### Ekonomia społeczna 
 
 
 2004-2006 
