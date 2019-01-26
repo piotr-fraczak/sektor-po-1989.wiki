@@ -166,6 +166,8 @@ Zarejestrowane: Forum Darczyńców Stowarzyszenie Lokalnych Liderów Grup Obywat
 
 ## 2005
 
+zaczyna wychodzić Trzeci Sektor
+
 Rozpoczynaja sie konsultacje Narodowego Planu Rozwoju (NPR) na lata 2007-2014. Powstaje Sekretariat ds.Konsultacji NPR prowadzony był przez Stowarzyszenie na rzecz FIP we współpracy z OFOP-em
 
 Fundacja Rozwoju Społeczeństwa Obywatelskiego i Stowarzyszenie Liderów Lokalnych Grup Obywatelskich doprowadza do sformułowania Deklaracji zachowania przejrzystości na poziomie regionalnym
