@@ -182,7 +182,7 @@ Powołana zostaje Rada Pożytku Publicznego II kadencji. Pozarzadowi przedstawic
 
 ## 2007
 
-Część pozarządowych członków Rady Działalności Pożytku Publicznego wysyła do ówczesnej minister pracy Kalaty list, apelujący, aby Ministerstwo zechciało bliżej współpracować z Radą oraz rozwiązało te problemy, której dzisiaj przeszkadzają jej sprawnie działać.
+Część pozarządowych członków Rady Działalności Pożytku Publicznego wysyła do ówczesnej minister pracy Kalaty list, apelujący, aby Ministerstwo zechciało bliżej współpracować z Radą oraz rozwiązało te problemy, której dzisiaj przeszkadzają jej sprawnie działać. https://publicystyka.ngo.pl/list-otwarty-rdpp
 
 ## 2008
 
@@ -196,7 +196,7 @@ Na wniosek GRSO KK NSRO przyjmuję Uchwałe w sprawie roli konsultacji społeczn
 
 Powstają: Koalicja Otwartej Edukacji
 
-# Nowe tredy
+# Nowe trendy
 
 ## 2009
 
@@ -207,6 +207,9 @@ Powstają: Fundacja Panoptykon
 
 
 ## 2010
+
+Agnieszka Graff, Urzędasy, bez serc, bez ducha, „Gazeta Wyborcza”, 6 stycznia 2010
+
 
 Zaczyna wychodzić Federalist(k)a
 
