@@ -38,9 +38,10 @@ Ośrodków Wsparcia - prapoczątki dzisiejszej Sieci SPLOT
 
 ## 1994 - 1996
 
-W 1995 pojawia się w Polsce Projekt DemNet (Projekt Sieci Demokratycznej), w Ramach Ministerstwa Pracy likwiduje się Wydział ds Współpracy. Powstaje stanwisko Pełnomocnika - Krzysztof Więckiewicz
+w Ramach Ministerstwa Pracy likwiduje się Wydział ds Współpracy. Powstaje stanowisko Pełnomocnika - Krzysztof Więckiewicz. 
+W 1995 pojawia się w Polsce Projekt DemNet (Projekt Sieci Demokratycznej), 
 
-RAMKA: Projekt Sieci Demokratycznej DemNet 1995-1998 finansowany przez USAID (Agencję Rządu USA ds Rozwoju Międzynarodowego) - rozdano 91 grantów 67 organizacjom na łączną kwotę 2 milionów dolarów. Zespół Projektu Sieci Demokratycznej przekształcił się w Akademię Rozwoju Filantropii. Publikacja podsumowująca "Porządnie poza rządem" Warszawa 1998
+   RAMKA: Projekt Sieci Demokratycznej DemNet 1995-1998 finansowany przez USAID (Agencję Rządu USA ds Rozwoju Międzynarodowego) - rozdano 91 grantów 67 organizacjom na łączną kwotę 2 milionów dolarów. Zespół Projektu Sieci Demokratycznej przekształcił się w Akademię Rozwoju Filantropii. Publikacja podsumowująca "Porządnie poza rządem" Warszawa 1998
 
 To czas wielkiej debaty w sektorze. W sferze ideologicznej dyskutowano np. o kwestii Karty Zasad Działania Organizacji Pozarządowych (uchwalonej w 1996). Część tej dyskusji dotyczyła samej formy organizacji infrastruktury. Problem zarysował tekst Jerzego Boczonia "Rola i miejsce struktur pośredniczących w rozwoju sektora pozarządowego {Roczniak nr 0/1995}, który w triadzie:  (1) pełnomocnicy ds współpracy z organizacjami, (2) struktury parasolowe (federacje) i (3) centra wsparcia, wybiera centra, gdzie "niezależne organizacje podejmują rozmaite działania, mające na celu dostarczenie szerokiego wsparcia poszczególnym organizacjom i sektorowi jako całości". Dyskusja ta toczyła się na marginesie kolejnych regionalnych FIP-ów - szczególnie burzliwa w Poznaniu, gdzie organizacją FIP-u (w przeciwieństwie np. do Gdańska czy Lublina) była lokalna federacja (Wielkopolski Sejmik Pozarządowy ?). Odpowiedzią na tezy w Roczniaku odpowiedział na Łamach Biuletynu Forum Fundacji Polskich (12/1996) Piotr Konczewski w tekście "Teza i antyteza".
 
@@ -66,7 +67,7 @@ Systematycznie wspierana jest rozbudowa lokalnej współpracy (pomoc organizacji
 
 Zaczyna się też wspieranie projektów sieciowych 
 
-* fundusze lokalne, ARF
+* fundusze lokalne w ramach Akademii Rozwoju Filantropii
 
 * cale BORIS
 
@@ -77,22 +78,21 @@ Zaczyna się też wspieranie projektów sieciowych
 
 ## 1999- 2004 Nowe otwarcie
 
-Stowarzyszenie na rzecz FIP podejmuje znów działania infrastrukturalne. Tworzy OBAL, zaczyna wydawać Biuletyn FIP, a za tym idzie Towarzystwo Wzajemnej Informacji (???), który przekształca się w NGO.PL
+Stowarzyszenie na rzecz FIP podejmuje znów działania infrastrukturalne. Tworzy OBAL, zaczyna wydawać Biuletyn FIP, a za tym idzie Towarzystwo Wzajemnej Informacji (???), który przekształca się w NGO.PL, Program Europejski FIP
 
 Pierwsze próby działań watchdogowych i rusza przy Fundacji Batorego program liderów grup obywatelskich
 
 Pełnomocnik ds organizacji, sposoby wyboru reprezentacji zespół parlamentarny
 
-Program Europejski FIP
-
-Organizacje podjęły decyzję o budowaniu federacji  20 lutego 2002 w Warszawie konferencja "Budowanie reprezentacji trzeciego sektora". Organizatorami spotkania były: Stowarzyszenie na rzecz Forum Inicjatyw Pozarządowych i Sieć Wspierania Organizacji Pozarządowych SPLOT. W konferencji uczestniczyło około 80 osób reprezentujących ponad 60 organizacji pozarządowych z całego kraju. Podczas III OFIPu powołano Grupę Inicjatywną na rzecz budowania federacji organizacji pozarządowych. Przystąpiło do niej około 60 organizacji z całej Polski.  Pierwsze Walne Zgromadzenie odbyło się 6 grudnia 2003 roku.
+Organizacje podjęły decyzję o budowaniu federacji  20 lutego 2002 w Warszawie konferencja "Budowanie reprezentacji trzeciego sektora". Organizatorami spotkania były: Stowarzyszenie na rzecz Forum Inicjatyw Pozarządowych i Sieć Wspierania Organizacji Pozarządowych SPLOT. W konferencji uczestniczyło około 80 osób reprezentujących ponad 60 organizacji pozarządowych z całego kraju. Podczas III OFIPu powołano Grupę Inicjatywną na rzecz budowania federacji organizacji pozarządowych. Przystąpiło do niej około 60 organizacji z całej Polski.  Pierwsze Walne Zgromadzenie Ogólnopolskiej Federacji Organizacji Pozarządowych odbyło się 6 grudnia 2003 roku.
 
 
 2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce", 
+
 ***
 
 ## Różne drogi od 2004
-Po 2004 a był to czas gdy wchodzi w życie UDPPiW, Polska wchodzi w trwającą europejską perspektywę finansową 2004-2006. Zaczynaja się procesy, które odbywają się równolegle
+Po 2004 a był to czas gdy wchodzi w życie UDPPiW, Polska wchodzi do Unii i jednocześnie wpasowuje się w końcówkę (2004-2006) w trwającą europejską perspektywę finansową. Zaczynaja się procesy, które odbywają się równolegle
 
 ### wewnątrz sektora
 
@@ -100,7 +100,7 @@ z jednej strony ofop nie może ruszyć z drugiej Mott i Batory organizują konku
 
 ### Pożytek publiczny 
 
-Ustawa o pożytku - w kwestii infrastruktury - przewidywała
+Ustawa o pożytku - w kwestii infrastruktury - przewidywała:
 
 1. obszar pożytku, który polegał na wsparciu innych organizacji
 
@@ -110,7 +110,9 @@ wymienionych w art. 3 ust. 3, w zakresie określonym w pkt 1–32a. Dz.U. 2003 n
 
 2. rada pożytku i departament pożytku
 
-Początkowo było tylko krajowa RDPP 
+Początkowo było tylko krajowa RDPP (kadencje 2003-2005, 2006-2009, 2009-2012, 2012-2015, 2015-2018, od 2018). Historia RDPP dobrze pokazuje zmiany w relacjach samorząd organizacje pozarządowe. Początkowo relacje układały się poprawnie. Minister w zasadzie akceptował (formalnie przedstawiciele organizacji nie są wybierani przez organizację ale przez Ministra) prawybory, które odbywały się na portalu ngo.pl. Jednak w czasie II kadencji, po zmianie władzy (dojście do władzy PIS i oddanie Ministerstwa Pracy Samoobronie, sytuacja się zaogniła. 2007 roku część pozarządowych członków Rady Działalności Pożytku Publicznego, czuło się "w obowiązku poinformować organizacje pozarządowe, że możliwości skutecznego pełnienia przez nas ustawowych funkcji oraz efektywnego wypełniania oczekiwanych przez środowisko pozarządowe zadań, staje się coraz bardziej ograniczona". Współpraca w kolejnych kadencjach RDPP zależała w dużej mierze od dobrej woli (politycznej) władzy. Pod koniec kadencji 2012-2015 doszło do porozumienia, w którym ustalono wspólna pracę nad rozszerzeniem Rady (umożliwiła to nowelizacja z  ) o wybranych przedstawicieli i wspólna praca nad budowaniem ciała o innych kompetencjach - Rady Dialogu Obywatelskiego w analogii do powołanej właśnie Rady Dialogu Społecznego. Kolejne wybory i dojście do władzy PiS zmienił plany. Do Rady wybranej w 2015 nowy Minister dobrał kolejne osoby do Rady. W trakcie kadencji RDPP została przeniesiona do Kancelarii Prezesa Rady Ministrów, gdzie powstał zupełnie nowy system  w oparciu o koncepcję Narodowego Instytutu Wolności. Można z przykrością stwierdzić, że sposób wyboru członków RDPP i kompetencje tego ciała nadal są dalekie od jednoznaczności
+. 
+
 
 3. rady pożytku 
 
