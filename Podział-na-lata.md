@@ -210,6 +210,8 @@ Powstają: Fundacja Panoptykon
 
 ## 2010
 
+Nowelizacja UDDPP
+
 Agnieszka Graff, Urzędasy, bez serc, bez ducha, „Gazeta Wyborcza”, 6 stycznia 2010
 
 
