@@ -1,7 +1,7 @@
 ## Różne drogi
 Po 2004 a był to czas gdy wchodzi w życie UDPPiW, Polska wchodzi do Unii Europejskiej (jednocześnie otrzymując już dofinansowanie w ramach trwającej europejskiej perspektywy finansowej (2004-2006). Oznacza to w istocie znaczące zmiany. Rozpoczynają się różne procesy, które odbywają się równolegle, choć przenikaja sie i nakładają na siebie. 
 
-### wewnątrz sektora
+### 1. wewnątrz sektora
 
 Powstaje Ogólnopolska reprezentacja sektora, która jednak w początkowym okresie ma kłopot w wypracowaniem własnej działania. Formę centrum koordynacyjnego pełni nadal Stowarzyszenie na rzecz FIP. Z drugiej Mott i Batory organizują konkurs na wsparcie infrastruktury tak powołany zostaje Funduszu ProBonus {por. Katarzyna Sadło (red.) "Z nami Łatwiej czyli Infrastruktura trzeciego sektora" Warszawa 2005} który rozpoczyna proces wsparcia dla integracji infrastruktury. Poza kolejnymi badaniami projekt ten przewiduje wspólne przeznaczenie posiadanych środków. Efektem tych działań było m.in. wspólna wkładka do Tygodnika Powszechnego Rzecz Obywatelska, wspólne targi infrastruktury na OFIP-ie, decyzja o "postanowieniu ba OFOP" i prace nad dokumentem, który ostatecznie przyjął formę autorskiej Wizji Rozwoju Społeczeństwa Obywatelskiego (Frączak, Rogaczewska, Wygnański) i opartej na niej Strategii Rozwoju Społeczeństwa Obywatelskiego przyjętej na OFIP-ie. Dokumenty też zostały wzięte pod uwagę w pracach rządowych i tworzonej Strategii Wspierania Rozwoju Społeczeństwa Obywatelskiego oraz stanowiły podstawę do ustalenia priorytetów powstającego Funduszu Inicjatyw Pozarządowych. 
 
@@ -9,7 +9,7 @@ Proces budowania autorytetu OFOP-u dobiega końca w 2011 roku, kiedy na VI OFIP-
 
 RAMKA Stowarzyszenie na rzecz FIP  
 
-### Pożytek publiczny 
+### 2. Pożytek publiczny 
 
 Ustawa o pożytku wprowadzała w w kwestii infrastruktury pewne rozwiązania, które dotyczyły w zasadzie dwóch podstawowych kwestii - działań na rzecz organizacji jako jednego z obszarów pożytku publicznego, oraz rad pożytku jako formy budowania swoistej reprezentacji sektora pozarządowego. 
 
@@ -28,7 +28,7 @@ Warto tu również wskazać na wzrastającą role departamentu pożytku publiczn
 
 W wyniku nowelizacji w 2010 mogły powstawać rady lokalne i wojewódzkie, powstaje konwent rad.
 
-### Fundusze Unijne
+### 3. Fundusze Unijne
 
 Sytuacja po 2004 to dla wielu organizacji konieczność przestawienia się z systemu grantowego funduszy przedakcesyjnych (w miarę przyjaznych dla inicjatyw społecznych i przeznaczanych na wsparcie dla organizacji realizujących różne cele) na fundusze strukturalne, które nie tylko wymagały miały określone cele (pewnym wyjątkiem była tu Inicjatywa Wspólnotowa EQUAL - ale o tym dalej). To co dla organizacjo infrastrukturalnych mogło być zadanie w tym systemie to kwestia wsparcia dla organizacji w przestawieniu się na nowe zadania, a także kwestie reprezentowania organizacji w procesie programowania, wdrażania, monitoringu i ewaluacji Funduszy Europejskich czyli w realizacji zasady partnerstwa. 
 
@@ -52,13 +52,11 @@ Historia ekonomii społecznej por. [[Ekonomia społeczna]] jest opisana gdzie in
 
 Nowa jakość (nie koniecznie pozytywną) w myślenie o organizacjach pozarządowych dała Inicjatywa Wspólnotowa EQUAL, której zadaniem było wzmocnienie tego, co zostało uznane za ekonomie społeczną. 
 
+OWESY Cenrtyfikowane OWESy  crzl
+
 - regionalizacjia FIO? 
 
 Badania PSDB  2010 ????????
-
-### Fundusze Europejskie i wspieranie ES
-
-
 
 
 #### Partycypacja
@@ -66,5 +64,4 @@ Animacja Publiczna
 
 CAl - tekst w Animacji Życia Publicznego
 
-## 2015-2015 Cenrtyfikowane OWESy Infrastruktura ES
 
