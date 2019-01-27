@@ -1,10 +1,8 @@
-
-
 ## Początki 1989-1992
 Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna), która chciała wspierać nie tylko poszczególne organizacje, ale i cały sektor. Historia polskich organizacji infrastrukturalnych po 1989 roku wiąże się początkowo z:
 
-1. bankami danych o inicjatywach społecznych (m.in. Bank Danych Inicjatyw Samopomocowych przy Komitecie Obywatelskim (Późniejsza Baza KLON), czy Biuro Informacji o Fundacjach i Stowarzyszeniach BIFIS {por. ASOCJACJE nr 1???}, 
-2. pierwszymi czasopismami - w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji. Pierwsze czasopisma to ekologiczne Zielone Brygady, Biuletyn Inicjatyw Społecznych (od 1990 Asocjacje), Pomost 
+1. bankami danych o inicjatywach społecznych (m.in. Bank Danych Inicjatyw Samopomocowych przy Komitecie Obywatelskim (Późniejsza Baza KLON), czy Biuro Informacji o Fundacjach i Stowarzyszeniach BIFIS, 
+2. pierwszymi czasopismami - w dobie przedinternetowej był to najlepszy sposób na dystrybucje informacji. Pierwsze czasopisma to w Krakowie ekologiczne Zielone Brygady, w Warszawie Biuletyn Inicjatyw Społecznych (od 1990 Asocjacje)i w Gdańsku Pomost. 
 3. pierwszymi inicjatywami federacyjnymi Krajowa Rada Organizacji Pozarządowych (KROP) i Forum Fundacji Polskich (FFP)
 4. pierwszymi organizacjami wspierającymi - taką formułę przyjęło np. Biuro Obsługi Ruchów Ekologicznych, powstaje Biuro Obsługi Ruchu Inicjatyw Samopomocowych (Społecznych) BORIS, czy wspomniany BIFIS (przekształcony później w działające przy Towarzystwie Przyjaciół Dzieci Biuro Obsługi Fundacji i Stowarzyszeń BOFIS). 
 
@@ -13,24 +11,26 @@ Koniec 1992 to także początek dyskusji nad pomocą zachodnią dla polskich org
 Z drugiej strony w ramach przygotowania dla Polski realizacji Programu PHARE "Civic Dialogue" organizacje zostały zaproszone do wypracowania założeń program zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze sprowadzały
 
 
-       RAMKA Budowanie mostów - phare dialog
+       RAMKA informacja PHARE DIALOG za Budowanie mostów
+
 
 ## 1992 - 1994
 
-Z początkiem 1993 rozpoczyna się proces budowania systemu wsparcia. Ruszają dwa podstawowe fundusze, które wyznaczały kierunek rozwoju organizacji i infrastruktury (kolejne edycje konkursu PHARE Dialog Społeczny oraz Funduszu Popierania Organizacji Pozarządowych Fundacji im. Stefana Batorego. Fundusze te wspierały konkretne rozwiązania infrastrukturalne -  w ramach Dialogu Społecznego system dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)) oraz program szkoleniowy, a w ramach Fundacji Batorego - Bazy Danych KLON JAWOR i Forum Fundacji Polskich.  
+Z początkiem 1993 rozpoczyna się proces budowania systemu wsparcia. Ruszają dwa podstawowe fundusze, które wyznaczały kierunek rozwoju organizacji i infrastruktury (są to kolejne edycje konkursu PHARE Dialog Społeczny oraz Funduszu Popierania Organizacji Pozarządowych Fundacji im. Stefana Batorego. Fundusze te wspierały (częściowo w ramach działań własnych) konkretne rozwiązania infrastrukturalne -  w ramach Dialogu Społecznego system dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)) oraz program szkoleniowy, a w ramach Fundacji Batorego - wówczas m.in. Forum Fundacji Polskich. Oba fundusze stawiały na wspieranie Bazy Danych KLON JAWOR, która - wówczas jeszcze w formie grubych woluminów - podstawowe dane o organizacjach sektora. 
 
-Pojawiają się też nowi aktorzy. Rozpoczynają się pracę nad ideą Forum Inicjatyw Pozarządowych (zob OFIPy) zakończone w 1994 roku I regionalnym FIP-em w Gdańsku. 
+Pojawiają się też nowi aktorzy. Rozpoczynają się w 1993 pracę nad ideą Forum Inicjatyw Pozarządowych (zob OFIPy) zakończone w 1994 roku I regionalnym FIP-em w Gdańsku. 
 
 Widać też efekty wniosków z badania Fundacji Braci Rockefellerów. W 1994 Rozpoczyna działalność Program Rozwoju Społeczeństwa Obywatelskiego, którego celem było wyszkolenie trenerów dla organizacji pozarządowych (późniejsza Fundacja Rozwoju społeczeństwa Obywatelskiego).
 
 Zupełnie z innym działaniem (równoległym) mieliśmy do czynienia w ramach przedakcesyjnego Programu
-Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
+Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy (specjalne Biuro Współpracy z Organizacjami Pozarządowymi) stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
 Ośrodków Wsparcia - prapoczątki dzisiejszej Sieci SPLOT
 
 ## 1994 - 1996
 
-w Ramach Ministerstwa Pracy likwiduje się Wydział ds Współpracy. Powstaje stanowisko Pełnomocnika - Krzysztof Więckiewicz. 
-W 1995 pojawia się w Polsce Projekt DemNet (Projekt Sieci Demokratycznej), 
+Po wyborach w Ramach Ministerstwa Pracy likwiduje się Wydział ds Współpracy. Powstaje stanowisko Pełnomocnika - Krzysztof Więckiewicz - będzie bez przerwy pełnił funkcje odpowiedzialnego za współpracę, aż do 2015???). 
+
+W 1995 pojawia się w Polsce Projekt DemNet (Projekt Sieci Demokratycznej) _RAMKA,_ której dyrektorem zostaje Paweł Łukasiak _RAMKA? _
 
    RAMKA: Projekt Sieci Demokratycznej DemNet 1995-1998 finansowany przez USAID (Agencję Rządu USA ds Rozwoju Międzynarodowego) - rozdano 91 grantów 67 organizacjom na łączną kwotę 2 milionów dolarów. Zespół Projektu Sieci Demokratycznej przekształcił się w Akademię Rozwoju Filantropii. Publikacja podsumowująca "Porządnie poza rządem" Warszawa 1998
 
@@ -56,17 +56,9 @@ Jednak w 1997 powstałe Stowarzyszenie na rzecz FIP podpisało umowę współpra
 
 Systematycznie wspierana jest rozbudowa lokalnej współpracy (pomoc organizacji w przygotowywaniu i wdrażaniu programów współpracy, gdzie lokalne fora inicjatyw pozarządowych, lokalne ośrodki wsparcia (czasem - jak w Gdyni - budowane w ramach struktur samorządowych) i programy współpracy (wtedy jeszcze pomysły na unormowanie współpracy wynikające z chęci współdziałania a nie narzuconych przepisów)
 
-Zaczyna się też wspieranie projektów sieciowych, poza siecią SPLOT tworzą się:
+Zaczyna się też wspieranie projektów sieciowych - infrastruktury sieciowej. Czymś co w przeciwieństwie do federacji działa na zasadzie swoistej franczyzy, gdy organizacja mająca idee (a także często specjalne środki) dobiera sobie lub tworzy organizacje objęte swoistym patronatem. Takie były - jak widzieliśmy - początki sieci SPLOT (która przyjęła ostatecznie jednak formułę federacji), powstawały też fundusze lokalne w ramach Akademii Rozwoju Filantropii, Biura Porad Obywatelskich, z inicjatyw BORISa Cale (FAL)i Centra Wolontariatu (Sieć CW). 
 
-* fundusze lokalne w ramach Akademii Rozwoju Filantropii
-
-* Biura Porad Obywatelskich
-
-* cale BORIS
-
-* Centra Wolontariatu
-
-1999 - znika Forum Fundacji Polskich
+Wydaje się, że ostatecznie zwycięża opcja wspierania. 1999 - znika Forum Fundacji Polskich. Kryzys dotyka także pisma pozarządowe. W 2001 ASOCJACJE i Zielone Brygady podejmują próbę zmiany formuły, ale ewidentnie kończy się pewna epoka.  
 
 
 ## 1999- 2004 Nowe otwarcie
