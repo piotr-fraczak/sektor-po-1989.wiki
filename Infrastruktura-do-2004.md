@@ -63,22 +63,16 @@ Wydaje się, że ostatecznie zwycięża opcja wspierania. 1999 - znika Forum Fun
 
 ## 1999- 2004 Nowe otwarcie
 
-Stowarzyszenie na rzecz FIP podejmuje znów działania infrastrukturalne. Tworzy OBAL, zaczyna wydawać Biuletyn FIP, a za tym idzie Towarzystwo Wzajemnej Informacji (???), który przekształca się w NGO.PL, Program Europejski FIP
+Stowarzyszenie na rzecz FIP podejmuje znów działania infrastrukturalne. Tworzy Organizacje Pozarządowe a Legislacja (OPAL) w oparciu o dwie osoby (Piotr Marciniak i Maria Nowakowska) byłych parlamentarzystów prowadzącycy w poprzedniej kadencji zespół ds organizacji pozarządowych, zaczyna wychodzić Biuletyn FIP, a za tym powstaje Towarzystwo Wzajemnej Informacji (???), który przekształca się w NGO.PL. Powstaje Program Europejski FIP. 
 
 Pierwsze próby działań watchdogowych i rusza przy Fundacji Batorego program liderów grup obywatelskich
 
 Zwycięstwo AWS w wyborach parlamentarnych i hasło "państwa obywatelskiego" dawało nadzieję na uporządkowanie relacji organizacji pozarządowych z rządem. Powołanie prof. Zbigniewa Woźniaka na Pełnomocnika Prezesa Rady Ministrów ds. Współpracy z Organizacjami Pozarządowymi(po roku w ramach reorganizacji rządu funkcja zostaje zlikwidowana). Po raz pierwszy pojawił się problem wyboru reprezentacji do współpracy z rządem. Z powodu braku procedur i pomysłów wyboru dokonano na jednej z konferencji, co budziło watpliwości w środowisku. Dodatkowym sposobem współpracy było powołanie pod symboliczną nazwą Forum Inicjatyw Pozarządowych specjalnego zespołu w Parlamencie. Harmonijna współpraca zakończyła po przedłużających się pracach nad ustawą się po efektach wprowadzenia Ustawy o finansach publicznych, która w istocie uderzyła w sektor pozarządowy realizujący usługi społeczne. 
 
-Memorandum własna propozycja ustawy
-
-Poszukiwanie nowych dróg
+Memorandum  oraz własna propozycja ustawy
 
 Organizacje podjęły decyzję o budowaniu federacji  20 lutego 2002 w Warszawie konferencja "Budowanie reprezentacji trzeciego sektora". Organizatorami spotkania były: Stowarzyszenie na rzecz Forum Inicjatyw Pozarządowych i Sieć Wspierania Organizacji Pozarządowych SPLOT. W konferencji uczestniczyło około 80 osób reprezentujących ponad 60 organizacji pozarządowych z całego kraju. Podczas III OFIPu powołano Grupę Inicjatywną na rzecz budowania federacji organizacji pozarządowych. Przystąpiło do niej około 60 organizacji z całej Polski. Pierwsze Walne Zgromadzenie Ogólnopolskiej Federacji Organizacji Pozarządowych odbyło się 6 grudnia 2003 roku.
 
+2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce". Dyskusja nad nim prowadzi do powstania Programu na rzecz infrastruktury ProBonus koordynowanego przez Fundację Rozwoju Społeczeństwa Obywatelskiego. 
 
-
- http://www.ekonomiaspoleczna.pl/files/civicpedia.pl/public/raporty/jonh_hopkins_pol_2000.pdf
-
-
-2002 - na zlecenie Fundacji Charlesa Stewarda Motta i Fundacji im Stefana Batorego przygotowany "Raport z analizy dotychczasowych kierunków, obszarów i efektów wsparcia działań pozarządowych organizacji infrastrukturalnych w Polsce", 
-
+Wszystkie procesy - legislacyjny, europejski, reprezentacji i integracji infrastruktury to juz opowieść w kolejnym etapie: [[Infrastruktura po 2004]]
