@@ -15,8 +15,41 @@ W Historii infrastruktury wyodrębnić należy, podobnie jak w całej historii, 
 [[Infrastruktura po 2004]]
 ***
 
-## Ró
-Bibliografia
+## notatki
+
+???? Maróz i organizacje wiejskie 
+
+Kolumny i organizacje ekologiczne
+
+xxxxxxxxxxxxxx
+
+# Notatki
+Infrastruktury branżowe
+
+Co po funduszach zewnętrznych - Fundusz współpracy, Stowarzyszenie Dialog, Akademia Rozwoju Filantropii
+
+
+### Federacje, ośrodki wsparcia, pełnomocnicy
+
+### Czasopisma 
+
+### Doradztwo
+
+FRSO
+
+### Reprezentacja
+
+### Integracja
+
+Pro Bonus
+
+## Przykłady infrastruktury branżowej 
+
+
+
+# Kościec czy komórki pasożytnicze
+
+## Bibliografia
 
 Piotr Frączak Organizacje infrastruktury sektora pozarządowego w Polsce. Analiza działań" Centrum BORDO Warszawa 2003
 
