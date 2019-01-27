@@ -74,34 +74,3 @@ CAl - tekst w Animacji Życia Publicznego
 
 ## 2015-2015 Cenrtyfikowane OWESy Infrastruktura ES
 
-???? Maróz i organizacje wiejskie 
-
-Kolumny i organizacje ekologiczne
-
-xxxxxxxxxxxxxx
-
-# Notatki
-Infrastruktury branżowe
-
-Co po funduszach zewnętrznych - Fundusz współpracy, Stowarzyszenie Dialog, Akademia Rozwoju Filantropii
-
-
-### Federacje, ośrodki wsparcia, pełnomocnicy
-
-### Czasopisma 
-
-### Doradztwo
-
-FRSO
-
-### Reprezentacja
-
-### Integracja
-
-Pro Bonus
-
-## Przykłady infrastruktury branżowej 
-
-
-
-# Kościec czy komórki pasożytnicze
