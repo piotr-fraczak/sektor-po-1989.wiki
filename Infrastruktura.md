@@ -32,6 +32,38 @@ Kolumny i organizacje ekologiczne
 xxxxxxxxxxxxxx
 
 # Notatki
+
+## Od Łukasza
+
+
+Regionalen Ośrodki Polityki Społecznej (jako koordynatorów ES)
+- ciała ustawowe obligatoryjne (i nieobligatoryjne) o charakterze mieszanym (Rada Sport, Rada Rynku Pracy, Rada ds. osób niepełnosprawnych, Rada Seniorów - tj. takie systemowe ciała, w których są przedstawiciele NGO i które konsultują/doradzają/reprezentują)
+- Strategiczna Mapa Drogowa
+- powstanie KIPR (żeby też była ta inna strona)
+- proces akredytacji AKSES (temu można sporo poświęcić)
+- infrastruktura edukacyjna (kwestie studiów podyplomowych z zakres ekonomii społecznej robione przez MSAP, teraz też idzie jakiś wątek edukacyjny, który może mieć charakter podypolomówki, kwestie certyfikowanych doradców biznesowych, AntyUniwerystet!)
+- do ciekawego dialogu/polemiki jest kwestia prób wpasowania się pozarządków w ekonomię społeczną i w ogóle relacji pozarządowki i spółdzielców (NGO vs. "Cezarianie" :D)
+- generatory ofert (bardziej mi chodzi o jakąś informatyzację...)
+- OSESy jako ważne spotkania ekonomii społecznej, też ciekawy jest inny ich charakter od pozarządowych spotkań (zawsze dostawało się fajne pendrive'y i można było sobie pospać w hotelu jak rasowy biznesmen, a przy okazji porozmawiać przy szwedzkim stole o osobach wykluczonych... ta...)
+- Szkoły Trenerów (te najważniejsze)
+- Centra Wolontariatu
+- Nagrody sektorowe (nie wiem na ile to infrastruktura, raczej średnio, ale jeżeli jakaś branża ma jakieś nagrody, to jakoś to o tej branży świadczy)
+- dylemat centrow organizacji pozarządowych prowadzonych przez samorząd lub na zlecenie samorządu (lub zupełnie poza samorządem - takich nie znam...)
+- KRS (KRS w którymś tam roku powstał i kwestia wpisywania do niego podmiotów też chyba jest istotna)
+- ewidencje w starostwach (kluby sportowe)
+- powstanie UKSów
+- KGW
+- OSP
+- Techsoup jako organizacja która zaopatrza ngosy w sprzęty/programy
+- Program Klub w MSiT (program skierowany na podmiot, nie zadanie, ciekawy jako taki)
+- Pełnomocnicy ds. ngo i ich różne zjazdy
+- Konwent Rad Dz. Pożytku Publicznego
+- może jakieś najważniejsze związki albo jakieś takie twory w stylu UTW, Kluby Gazety Polskiej (nie wiem co to jest dokładnie, ale to chyba jest taka infrastruktura społęczeństwa obywatelskiego wariant prawicowy)
+- mechanizmy pożyczkowe dla oerganiacji (TISE, BGK)
+- wpływ Internetu na organizacje (to jest ciekawy wątek, zahaczymy o informatyzację kraju, ona musi mieć jakieś swoje odbicie w tym co się w organizacjach zadziało, na sposób komunikacji, zarządzania, relacje - nie wiem pod jakim kątem to chwytać...)
+
+## Inne
+
 Infrastruktury branżowe
 
 Co po funduszach zewnętrznych - Fundusz współpracy, Stowarzyszenie Dialog, Akademia Rozwoju Filantropii
