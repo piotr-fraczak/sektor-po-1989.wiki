@@ -8,7 +8,7 @@ Znaczącym wsparciem  była pomoc zachodnia (np. francuska, amerykańska, unijna
 
 Koniec 1992 to także początek dyskusji nad pomocą zachodnią dla polskich organizacji. Ogłoszone są wyniki badań {Daniel Siegel, Jenny Yancey "Odrodzenie społeczeństwa obywatelskiego. Rozwój sektora organizacji pozarządowych w Europie Środkowo-Wschodniej a rola pomocy zachodniej" Fundacja Braci Rockefellerów Nowy York 1992}, które zwracały uwagę na nieadekwatność pomocy zachodniej. 
 
-Z drugiej strony w ramach przygotowania dla Polski realizacji Programu PHARE "Civic Dialogue" organizacje zostały zaproszone do wypracowania założeń program zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze sprowadzały
+Z drugiej strony w ramach przygotowania dla Polski realizacji Programu PHARE "Civic Dialogue" organizacje zostały zaproszone do wypracowania założeń programu. Ostatecznie zadecydowano o tworzeniu infrastruktury w oparciu o nowy byt Fundusz Współpracy. Działania w tym obszarze sprowadzały
 
 
        RAMKA informacja PHARE DIALOG za Budowanie mostów
@@ -16,11 +16,27 @@ Z drugiej strony w ramach przygotowania dla Polski realizacji Programu PHARE "Ci
 
 ## 1992 - 1994
 
-Z początkiem 1993 rozpoczyna się proces budowania systemu wsparcia. Ruszają dwa podstawowe fundusze, które wyznaczały kierunek rozwoju organizacji i infrastruktury (są to kolejne edycje konkursu PHARE Dialog Społeczny oraz Funduszu Popierania Organizacji Pozarządowych Fundacji im. Stefana Batorego. Fundusze te wspierały (częściowo w ramach działań własnych) konkretne rozwiązania infrastrukturalne -  w ramach Dialogu Społecznego system dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)) oraz program szkoleniowy, a w ramach Fundacji Batorego - wówczas m.in. Forum Fundacji Polskich. Oba fundusze stawiały na wspieranie Bazy Danych KLON JAWOR, która - wówczas jeszcze w formie grubych woluminów - podstawowe dane o organizacjach sektora. 
+Z początkiem 1993 rozpoczyna działać rozbudowany system wsparcia. 
+
+1. Ruszają dwa podstawowe fundusze, które wyznaczały kierunek rozwoju organizacji i infrastruktury (są to kolejne edycje konkursu PHARE Dialog Społeczny oraz Funduszu Popierania Organizacji Pozarządowych Fundacji im. Stefana Batorego. 
+
+2. Częściowo wspierane z tych funduszy (częściowo w ramach działań własnych) konkretne rozwiązania infrastrukturalne:
+
+W ramach PHARE Dialog
+* system dostarczania informacji (Centrum Informacji BORDO - dziś pozostałości w bibliotece OFOP)
+* program szkoleniowy w ramach , którego dalekim efektem było powstanie STOP-u
+
+Fundacja Batorego z Fundacją Francja 
+
+* wspierała federację Forum Fundacji Polskich. 
+
+Oba fundusze 
+
+* stawiały na wspieranie Bazy Danych KLON JAWOR, która - wówczas jeszcze w formie grubych woluminów - podstawowe dane o organizacjach sektora. 
 
 Pojawiają się też nowi aktorzy. Rozpoczynają się w 1993 pracę nad ideą Forum Inicjatyw Pozarządowych (zob OFIPy) zakończone w 1994 roku I regionalnym FIP-em w Gdańsku. 
 
-Widać też efekty wniosków z badania Fundacji Braci Rockefellerów. W 1994 Rozpoczyna działalność Program Rozwoju Społeczeństwa Obywatelskiego, którego celem było wyszkolenie trenerów dla organizacji pozarządowych (późniejsza Fundacja Rozwoju społeczeństwa Obywatelskiego).
+3. Widać też efekty wniosków z badania Fundacji Braci Rockefellerów. W 1994 Rozpoczyna działalność Program Rozwoju Społeczeństwa Obywatelskiego, którego celem było wyszkolenie trenerów dla organizacji pozarządowych (późniejsza Fundacja Rozwoju społeczeństwa Obywatelskiego).
 
 Zupełnie z innym działaniem (równoległym) mieliśmy do czynienia w ramach przedakcesyjnego Programu
 Phare  „Organizacje Pozarządowe – Świadczenie Usług Socjalnych” (znany jako Program 0-22), gdzie w wyniku działania Ministerstwa Pracy (specjalne Biuro Współpracy z Organizacjami Pozarządowymi) stworzono pięć (w Gdańsku, Katowicach, Lublinie, Poznaniu i Warszawie) Regionalnych
