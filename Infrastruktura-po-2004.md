@@ -30,7 +30,7 @@ W wyniku nowelizacji w 2010 mogły powstawać rady lokalne i wojewódzkie, powst
 
 ### 3. Fundusze Unijne
 
-Sytuacja po 2004 to dla wielu organizacji konieczność przestawienia się z systemu grantowego funduszy przedakcesyjnych (w miarę przyjaznych dla inicjatyw społecznych i przeznaczanych na wsparcie dla organizacji realizujących różne cele) na fundusze strukturalne, które nie tylko wymagały miały określone cele (pewnym wyjątkiem była tu Inicjatywa Wspólnotowa EQUAL - ale o tym dalej). To co dla organizacjo infrastrukturalnych mogło być zadanie w tym systemie to kwestia wsparcia dla organizacji w przestawieniu się na nowe zadania, a także kwestie reprezentowania organizacji w procesie programowania, wdrażania, monitoringu i ewaluacji Funduszy Europejskich czyli w realizacji zasady partnerstwa. 
+Sytuacja po 2004 to dla wielu organizacji konieczność przestawienia się z systemu grantowego funduszy przedakcesyjnych (w miarę przyjaznych dla inicjatyw społecznych i przeznaczanych na wsparcie dla organizacji realizujących różne cele) na fundusze strukturalne, które nie tylko wymagały miały określone cele (pewnym wyjątkiem była tu Inicjatywa Wspólnotowa [[EQUAL]] - ale o tym dalej). To co dla organizacjo infrastrukturalnych mogło być zadanie w tym systemie to kwestia wsparcia dla organizacji w przestawieniu się na nowe zadania, a także kwestie reprezentowania organizacji w procesie programowania, wdrażania, monitoringu i ewaluacji Funduszy Europejskich czyli w realizacji zasady partnerstwa. 
 
 Początkowo działało to w ramach programu Europejskiego FIP gdzie poprzez przedstawicielstwo orgnizacji pozarzadowych w Brukseli (Krzeczunowicz) oraz przez sieć tzw. łączników (???)
 
