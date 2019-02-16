@@ -162,6 +162,8 @@ Zarejestrowane: Ogólnopolska Federacja Organizacji Pozarządowych
 
 ## 2004
 
+Stratuje [[EQUALL]]
+
 Zarejestrowane: Forum Darczyńców Stowarzyszenie Lokalnych Liderów Grup Obywatelskich (obecnie Watchdog Polska)
 
 ## 2005
