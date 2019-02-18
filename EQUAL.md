@@ -1,11 +1,35 @@
 Jak to z Equalem było? notatki z pamięci
 
-Pojawił się w 2004 trochę z zaskoczenia (chyba w dyskusjach przedakcesyjnych organizacje go trochę przegapiły - przepytać Kubę ja wtedy bardziej siedziałem w ProBonusie). Wydawał się być "Łakomym kąskiem" dla organizacji infrastrukturalnych. Stąd wiele organizacji się zaangażowało. W konkursie startowały partnerstwa, co już samo w sobie było i wyzwaniem i szansą (na udział większej liczby organizacji w realizacji projektów). 
+Pojawił się w 2004 trochę z zaskoczenia (chyba w dyskusjach przedakcesyjnych organizacje go trochę przegapiły - przepytać Kubę ja wtedy bardziej siedziałem w ProBonusie). Wydawał się być "łakomym kąskiem" dla organizacji infrastrukturalnych. Stąd wiele organizacji się zaangażowało. W konkursie startowały partnerstwa, co już samo w sobie było i wyzwaniem i szansą (na udział większej liczby organizacji w realizacji projektów). 
 
-W efekcie zaangażowany byłem w dwa projekty i jako ekspert w Krajową Sieć Tematyczną Tematu D. 
+W efekcie zaangażowany byłem w dwa projekty Tematu D ("W poszukiwaniu polskiego modelu ekonomii społecznej" i "Partnerstwo dla Rain Mana - Rain Man dla Partnerstwa") i, jako ekspert, w Krajową Sieć Tematyczną tego tematu. 
 
-Oczywiście temat D był najbardziej interesujący dla organizacji infrastrukturalnych jako ten, w którym pracowało się nad tworzeniem polskiego modelu gospodarki społecznej. 
+Oczywiście temat D był najbardziej interesujący dla organizacji infrastrukturalnych jako ten, w którym pracowało się nad tworzeniem polskiego modelu gospodarki społecznej. W tym obszarze śledziłem przede wszystkim trzy:  "Tu jest praca", "W stronę polskiego modelu gospodarki społecznej - budujemy nowy Lisków" i oczywiście "W poszukiwaniu polskiego modelu ekonomii społecznej". 
 
+***
+
+Temat D
+
+D0104	Ekonomia społeczna w praktyce
+D0106	Partnerstwo Inicjatyw Nowohuckich
+D0190	Cyberręka lidera - wspieranie liderów społecznych przemian w Polsce
+D0214	Partnerstwo MUFLON
+D0219	"Możemy więcej" - Partnerstwo na rzecz spółdzielni socjalnych
+D0249	Kluczowa rola gminy w aktywizacji zawodowej osób niepełnosprawnych
+D0344	W stronę polskiego modelu gospodarki społecznej - budujemy nowy Lisków
+D0391	Akademia Przedsiębiorczości - rozwój alternatywnych form zatrudnienia
+D0406	Partnerstwo na rzecz aktywizacji zawodowej Romów poprzez narzędzia gospodarki społecznej
+D0438	Koalicja Łamania Oporów Społecznych "KŁOS"
+D0442	Transfer doświadczeń w zakresie gospodarki społecznej ekologicznych organizacji z Europy Zachodniej
+D0443	Gospodarka Społeczna na Bursztynowym Szlaku
+D0450	Na fali
+D0456	Tu jest praca
+D0461	Partnerstwo dla Rain Mana - Rain Man dla Partnerstwa
+D0519	Krakowska inicjatywa na rzecz gospodarki społecznej - "Cogito"
+D0603	Wirtualny Inkubator Gospodarki Społecznej - model funkcjonowania w sieci współpracy
+D0681	Mazurski Feniks
+D0685	Partnerstwo na rzecz profesjonalizacji trzeciego sektora
+D0690	Spółdzielnia Socjalna "Ul"
 
 ***
 
